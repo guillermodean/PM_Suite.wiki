@@ -1,0 +1,70 @@
+== PM Suite - User Guide ==
+
+Welcome to the PM Suite, your personal project management assistant! This guide will walk you through the various features of the suite and how to make the most of its capabilities.
+
+=== Table of Contents ===
+
+# [Installation](#installation)
+# [Organize Desktop](#organize-desktop)
+# [Pomodoro Timer](#pomodoro-timer)
+# [Move Mouse Randomly](#move-mouse-randomly)
+# [List Organization](#list-organization)
+# [Tasks](#tasks)
+# [Encrypt 'secrets' Folder](#encrypt-secrets-folder)
+# [Decrypt 'secrets' Folder](#decrypt-secrets-folder)
+# [Find Something Intelligent](#find-something-intelligent)
+# [Additional Features](#additional-features)
+
+=== Installation ===
+
+1. Clone the PM Suite repository:
+   - `git clone https://github.com/yourusername/pmsuite.git`
+   - `cd pmsuite`
+
+2. Install the required dependencies:
+   - `pip install -r requirements.txt`
+
+3. Run the main script and select the desired feature from the console list:
+   - `python main.py`
+
+=== Organize Desktop ===
+
+Keep your desktop clutter-free by categorizing files into folders based on their types. The suite automatically identifies file types and organizes them into predefined folders.
+
+=== Pomodoro Timer ===
+
+Boost your productivity with the Pomodoro timer. Select the "Pomodoro Timer" option from the console list and follow the prompts.
+- The Pomodoro Timer allows you to select tasks that you've created using the Tasks feature. Simply follow the prompts to choose a task and add time to it during the Pomodoro session.
+
+=== Move Mouse Randomly ===
+
+Prevent your computer from going to sleep by moving the mouse randomly every 20 seconds. Select the "Move Mouse Randomly" option from the console list.
+- To exit the Move Mouse Randomly feature, press `Ctrl+C`.
+
+=== List Organization ===
+
+View the contents of the organization folder to see how well your desktop has been organized. Select the "List Organization" option from the console list.
+
+=== Tasks ===
+
+Manage your tasks by adding, removing, and updating tasks in a simple JSON file. Select the "Tasks" option from the console list.
+- To add a task, follow the prompts and provide the necessary details.
+- To delete a task, follow the prompts and select the task to be removed.
+
+=== Encrypt 'secrets' Folder ===
+
+Securely encrypt the 'secrets' folder within the organization directory using the Fernet encryption algorithm. The encryption key is stored within the organization folder. Select the "Encrypt 'secrets' Folder" option from the console list.
+
+=== Decrypt 'secrets' Folder ===
+
+Decrypt the 'secrets' folder using the stored encryption key. Provide the path to the key, and your secrets will be accessible again. Select the "Decrypt 'secrets' Folder" option from the console list.
+
+=== Find Something Intelligent ===
+
+Need an intelligent comment for a meeting? Let PM Suite generate a thoughtful sentence for you. Select the "Find Something Intelligent" option from the console list.
+
+=== Additional Features ===
+
+Explore additional features such as a clipboard manager, code snippet manager, or even a distraction button. Select the "Additional Features" option from the console list for more details.
+
+Feel free to customize and expand the suite based on your preferences and needs. Happy project managing!
