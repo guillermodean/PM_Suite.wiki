@@ -47,9 +47,33 @@ View the contents of the organization folder to see how well your desktop has be
 
 === Tasks ===
 
-Manage your tasks by adding, removing, and updating tasks in a simple JSON file. Select the "Tasks" option from the console list.
-- To add a task, follow the prompts and provide the necessary details.
-- To delete a task, follow the prompts and select the task to be removed.
+- Initialization:
+    - The tasks feature is likely initialized when the main script (main.py) is executed.
+    - It might involve creating an empty list or data structure to store tasks.
+- Adding a Task:
+    - Users can add tasks using a specific command or interface.
+    - The code probably prompts the user for task details (e.g., description, due date).
+    - The input is then processed and added to the task list.
+- Viewing Tasks:
+    - Users can view their existing tasks.
+    - The code likely provides a command to display all tasks.
+    - It retrieves tasks from the list and presents them to the user.
+- Marking Tasks as Completed:
+    - Users can mark tasks as completed.
+    - The code may have a command to toggle the status of a task (e.g., from "incomplete" to "completed").
+    - It updates the task status in the list.
+- Editing Tasks:
+    - Users can modify task details (e.g., change description, due date).
+    - The code likely provides an edit command.
+    - It finds the task in the list and allows users to update relevant information.
+- Deleting Tasks:
+    - Users can remove tasks they no longer need.
+    - The code probably has a delete command.
+    - It removes the specified task from the list.
+- Persistence:
+    - The tasks are likely stored in memory during program execution.
+    - For long-term persistence, the code may save tasks to a file or database.
+    - When the program restarts, it loads tasks from the saved data.
 
 === Encrypt 'secrets' Folder ===
 
